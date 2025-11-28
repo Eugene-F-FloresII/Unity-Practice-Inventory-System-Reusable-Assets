@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f59395dc66930db44a60713c3f6ca95b, type: 3}
+  m_Name: Hammer
+  m_EditorClassIdentifier: 
+  Name: Hammer
+  icon: {fileID: 21300000, guid: 74b95f8fcc76fcc4cb42a25e8d3cdbe0, type: 3}
+  prefab: {fileID: 8911153320868843657, guid: 526704373892fd141aea1c7e1498f67e, type: 3}
+  stackMax: 0
+  description: Defeat your enemies with one swing.
+  damage: 150
+  weight: 25
+  rarity: Superior

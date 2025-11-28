@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f59395dc66930db44a60713c3f6ca95b, type: 3}
+  m_Name: Mace
+  m_EditorClassIdentifier: 
+  Name: Mace
+  icon: {fileID: 21300000, guid: cc2fc20f0f4c1264aa897c67dfcc4553, type: 3}
+  prefab: {fileID: 4859058387887549197, guid: 75a674ca041bec844b36d1cc62f90054, type: 3}
+  stackMax: 0
+  description: Bludgeon your enemies with pointy spikes.
+  damage: 125
+  weight: 15
+  rarity: Rare
